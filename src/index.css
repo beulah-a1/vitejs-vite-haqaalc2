@@ -1,0 +1,1187 @@
+/* =========================
+   GOOGLE FONT
+========================= */
+
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500;600;700&family=Montserrat:wght@300;400;500;600&display=swap');
+
+/* =========================
+   GLOBAL RESET + SPARKLE LUXE THEME
+========================= */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+:root {
+  --lavender: #e8d7ef;
+  --soft-lavender: #f5edf8;
+  --light-pink: #f9f2fb;
+  --purple: #a77bb7;
+  --deep-purple: #6f547d;
+
+  --white-glass: rgba(255, 255, 255, 0.6);
+
+  --text-dark: #37293f;
+  --text-light: #76657d;
+
+  --shadow: 0 12px 35px rgba(167, 123, 183, 0.16);
+
+  --bg: linear-gradient(135deg, #faf5fc, #f1e4f6, #fbf6fd);
+}
+
+body {
+  background: var(--bg);
+
+  min-height: 100vh;
+
+  color: var(--text-dark);
+
+  font-family: 'Montserrat', sans-serif;
+
+  animation: fadeIn 0.7s ease-in;
+}
+
+/* =========================
+   ANIMATIONS
+========================= */
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes slideDown {
+  from {
+    opacity: 0;
+    transform: translateY(-20px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes slideCart {
+  from {
+    transform: translateX(100%);
+  }
+
+  to {
+    transform: translateX(0);
+  }
+}
+
+/* =========================
+   HEADER
+========================= */
+
+header {
+  background: rgba(255, 255, 255, 0.45);
+
+  backdrop-filter: blur(18px);
+
+  padding: 20px 30px;
+
+  border-bottom: 1px solid #ead7f2;
+
+  position: sticky;
+
+  top: 0;
+
+  z-index: 100;
+
+  animation: slideDown 0.5s ease;
+}
+
+header h1 {
+  text-align: center;
+
+  font-family: 'Cormorant Garamond', serif;
+
+  font-size: 52px;
+
+  letter-spacing: 2px;
+
+  color: var(--deep-purple);
+
+  margin-bottom: 18px;
+
+  font-weight: 600;
+}
+
+/* =========================
+   SEARCH BAR
+========================= */
+
+.search-box {
+  display: flex;
+
+  gap: 10px;
+
+  margin-bottom: 16px;
+}
+
+.search-box input {
+  flex: 1;
+
+  padding: 13px 16px;
+
+  border-radius: 14px;
+
+  border: 1px solid #e8d7ef;
+
+  background: rgba(255, 255, 255, 0.7);
+
+  outline: none;
+
+  color: var(--text-dark);
+
+  font-family: 'Montserrat', sans-serif;
+
+  transition: 0.3s ease;
+}
+
+.search-box input:focus {
+  border-color: var(--purple);
+
+  box-shadow: 0 0 12px rgba(167, 123, 183, 0.2);
+}
+
+.search-box button {
+  padding: 13px 20px;
+
+  border: none;
+
+  border-radius: 14px;
+
+  background: var(--purple);
+
+  color: white;
+
+  cursor: pointer;
+
+  transition: 0.3s ease;
+}
+
+.search-box button:hover {
+  background: var(--deep-purple);
+
+  transform: translateY(-2px);
+}
+
+/* =========================
+   CATEGORY BAR
+========================= */
+
+.category-dropdown {
+  display: flex;
+
+  flex-wrap: wrap;
+
+  justify-content: center;
+
+  gap: 10px;
+
+  margin-top: 12px;
+}
+
+.category-dropdown div {
+  padding: 9px 18px;
+
+  border-radius: 30px;
+
+  background: rgba(255, 255, 255, 0.7);
+
+  border: 1px solid #ead7f2;
+
+  color: var(--deep-purple);
+
+  cursor: pointer;
+
+  transition: all 0.3s ease;
+
+  font-size: 14px;
+}
+
+.category-dropdown div:hover {
+  background: var(--purple);
+
+  color: white;
+
+  transform: translateY(-2px);
+}
+
+/* =========================
+   HEADER BUTTONS
+========================= */
+
+.buy-now-header-btn,
+.cart-btn {
+  padding: 11px 18px;
+
+  border: none;
+
+  border-radius: 14px;
+
+  cursor: pointer;
+
+  transition: 0.3s ease;
+
+  font-family: 'Montserrat', sans-serif;
+}
+
+.buy-now-header-btn {
+  background: var(--purple);
+
+  color: white;
+}
+
+.buy-now-header-btn:hover {
+  background: var(--deep-purple);
+
+  transform: translateY(-2px);
+}
+
+.cart-btn {
+  background: #37293f;
+
+  color: white;
+}
+
+.cart-btn:hover {
+  background: var(--purple);
+
+  transform: translateY(-2px);
+}
+
+/* =========================
+   HERO SECTION
+========================= */
+
+.hero-section {
+  display: grid;
+
+  grid-template-columns: 1fr 1fr;
+
+  gap: 40px;
+
+  align-items: center;
+
+  margin: 35px;
+
+  padding: 45px;
+
+  border-radius: 40px;
+
+  background: linear-gradient(
+    135deg,
+    rgba(255, 255, 255, 0.72),
+    rgba(232, 215, 239, 0.95)
+  );
+
+  box-shadow: var(--shadow);
+
+  overflow: hidden;
+}
+
+.hero-left {
+  padding: 10px;
+}
+
+.hero-subtitle {
+  font-size: 34px;
+
+  font-family: 'Cormorant Garamond', serif;
+
+  color: var(--deep-purple);
+
+  margin-bottom: 12px;
+
+  font-style: italic;
+}
+
+.hero-left h1 {
+  font-family: 'Cormorant Garamond', serif;
+
+  font-size: 78px;
+
+  line-height: 0.95;
+
+  color: var(--text-dark);
+
+  margin-bottom: 20px;
+
+  font-weight: 600;
+}
+
+.hero-text {
+  color: var(--text-light);
+
+  font-size: 18px;
+
+  margin-bottom: 28px;
+
+  max-width: 500px;
+
+  line-height: 1.7;
+}
+
+.hero-btn {
+  padding: 14px 30px;
+
+  border: none;
+
+  border-radius: 14px;
+
+  background: #37293f;
+
+  color: white;
+
+  cursor: pointer;
+
+  transition: 0.3s ease;
+
+  font-size: 15px;
+}
+
+.hero-btn:hover {
+  background: var(--purple);
+
+  transform: translateY(-3px);
+}
+
+.hero-right img {
+  width: 100%;
+
+  height: 620px;
+
+  object-fit: cover;
+
+  border-radius: 30px;
+}
+
+/* =========================
+   FEATURED TITLE
+========================= */
+
+.featured-title {
+  text-align: center;
+
+  margin-top: 30px;
+}
+
+.featured-title h2 {
+  font-family: 'Cormorant Garamond', serif;
+
+  font-size: 58px;
+
+  color: var(--deep-purple);
+
+  font-weight: 600;
+
+  letter-spacing: 2px;
+}
+
+/* =========================
+   PRODUCT GRID
+========================= */
+
+.product-grid {
+  display: grid;
+
+  grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+
+  gap: 28px;
+
+  padding: 35px;
+}
+
+/* =========================
+   PRODUCT CARD
+========================= */
+
+.product {
+  background: rgba(255, 255, 255, 0.65);
+
+  backdrop-filter: blur(14px);
+
+  border: 1px solid #ead7f2;
+
+  border-radius: 28px;
+
+  padding: 18px;
+
+  text-align: center;
+
+  box-shadow: var(--shadow);
+
+  transition: 0.35s ease;
+
+  overflow: hidden;
+}
+
+.product:hover {
+  transform: translateY(-8px);
+
+  box-shadow: 0 18px 40px rgba(167, 123, 183, 0.22);
+}
+
+.product img {
+  width: 100%;
+
+  height: 240px;
+
+  object-fit: cover;
+
+  border-radius: 20px;
+
+  transition: 0.4s ease;
+}
+
+.product:hover img {
+  transform: scale(1.05);
+}
+
+.product h3 {
+  margin-top: 16px;
+
+  font-family: 'Cormorant Garamond', serif;
+
+  font-size: 28px;
+
+  color: var(--deep-purple);
+
+  font-weight: 600;
+}
+
+.product p {
+  margin-top: 8px;
+
+  color: var(--text-light);
+
+  font-size: 16px;
+
+  font-weight: 500;
+}
+
+/* =========================
+   QUANTITY CONTROLS
+========================= */
+
+.qty-box {
+  display: flex;
+
+  justify-content: center;
+
+  align-items: center;
+
+  gap: 14px;
+
+  margin: 15px 0;
+}
+
+.qty-box button {
+  width: 35px;
+
+  height: 35px;
+
+  border: none;
+
+  border-radius: 10px;
+
+  background: #f0e3f5;
+
+  color: var(--deep-purple);
+
+  cursor: pointer;
+
+  transition: 0.3s ease;
+}
+
+.qty-box button:hover {
+  background: var(--purple);
+
+  color: white;
+}
+
+/* =========================
+   PRODUCT BUTTONS
+========================= */
+
+.product button {
+  width: 100%;
+
+  padding: 12px;
+
+  border: none;
+
+  border-radius: 14px;
+
+  cursor: pointer;
+
+  transition: 0.3s ease;
+
+  font-family: 'Montserrat', sans-serif;
+}
+
+.product button:last-child {
+  background: var(--purple);
+
+  color: white;
+}
+
+.product button:last-child:hover {
+  background: var(--deep-purple);
+
+  transform: translateY(-2px);
+}
+
+/* =========================
+   CART PANEL
+========================= */
+
+.cart-panel {
+  position: fixed;
+
+  top: 0;
+  right: 0;
+
+  width: 380px;
+
+  height: 100%;
+
+  background: #fbf5fd;
+
+  padding: 22px;
+
+  overflow-y: auto;
+
+  border-left: 1px solid #ead7f2;
+
+  box-shadow: -10px 0 35px rgba(0, 0, 0, 0.08);
+
+  z-index: 200;
+
+  animation: slideCart 0.4s ease;
+}
+
+/* =========================
+   CART ITEMS
+========================= */
+
+.cart-item {
+  display: flex;
+
+  gap: 12px;
+
+  align-items: center;
+
+  margin-bottom: 16px;
+
+  padding: 14px;
+
+  background: #f5edf8;
+
+  border-radius: 18px;
+}
+
+.cart-item img {
+  width: 70px;
+
+  height: 70px;
+
+  object-fit: cover;
+
+  border-radius: 14px;
+}
+
+/* =========================
+   CART BUTTONS
+========================= */
+
+.clear-btn,
+.checkout-btn {
+  width: 100%;
+
+  padding: 12px;
+
+  border: none;
+
+  border-radius: 14px;
+
+  margin-top: 12px;
+
+  cursor: pointer;
+
+  transition: 0.3s ease;
+}
+
+.clear-btn {
+  background: #eadcf0;
+
+  color: var(--deep-purple);
+}
+
+.checkout-btn {
+  background: var(--purple);
+
+  color: white;
+}
+
+.checkout-btn:hover {
+  background: var(--deep-purple);
+}
+
+/* =========================
+   RESPONSIVE
+========================= */
+
+@media (max-width: 900px) {
+  .hero-section {
+    grid-template-columns: 1fr;
+
+    padding: 28px;
+  }
+
+  .hero-left h1 {
+    font-size: 50px;
+  }
+
+  .hero-right img {
+    height: 380px;
+  }
+
+  .cart-panel {
+    width: 100%;
+  }
+}
+
+/* =========================
+   LOGIN PAGE (LAVENDER LUXE)
+========================= */
+
+.login-wrapper {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: var(--bg);
+}
+
+.login-card {
+  width: 380px;
+  padding: 35px;
+  border-radius: 30px;
+
+  background: rgba(255, 255, 255, 0.65);
+  backdrop-filter: blur(18px);
+
+  border: 1px solid #ead7f2;
+  box-shadow: var(--shadow);
+
+  text-align: center;
+
+  animation: fadeIn 0.6s ease;
+}
+
+.login-card h1 {
+  font-family: 'Cormorant Garamond', serif;
+  color: var(--deep-purple);
+  font-size: 34px;
+  margin-bottom: 5px;
+}
+
+.login-card p {
+  color: var(--text-light);
+  margin-bottom: 20px;
+}
+
+.login-card input {
+  width: 100%;
+  padding: 12px;
+  margin: 10px 0;
+
+  border-radius: 14px;
+  border: 1px solid #e8d7ef;
+
+  outline: none;
+
+  background: rgba(255, 255, 255, 0.7);
+}
+
+.login-card input:focus {
+  border-color: var(--purple);
+  box-shadow: 0 0 10px rgba(167, 123, 183, 0.25);
+}
+
+.login-card button {
+  width: 100%;
+  padding: 12px;
+  margin-top: 12px;
+
+  border: none;
+  border-radius: 14px;
+
+  background: var(--purple);
+  color: white;
+
+  cursor: pointer;
+
+  transition: 0.3s ease;
+}
+
+.login-card button:hover {
+  background: var(--deep-purple);
+  transform: translateY(-2px);
+}
+
+.hint {
+  margin-top: 15px;
+  font-size: 13px;
+  color: var(--text-light);
+}
+
+/* =========================
+   SPARKLE BACKGROUND
+========================= */
+
+.sparkles {
+  position: fixed;
+  inset: 0;
+
+  pointer-events: none;
+  overflow: hidden;
+
+  z-index: 0;
+}
+
+.sparkles::before,
+.sparkles::after {
+  content: '';
+  position: absolute;
+
+  width: 200%;
+  height: 200%;
+
+  background-image: radial-gradient(
+      circle,
+      rgba(255, 255, 255, 0.9) 1px,
+      transparent 1px
+    ),
+    radial-gradient(circle, rgba(167, 123, 183, 0.5) 1px, transparent 1px);
+
+  background-size: 60px 60px, 90px 90px;
+
+  animation: sparkleMove 25s linear infinite;
+
+  opacity: 0.35;
+}
+
+.sparkles::after {
+  animation-duration: 40s;
+  opacity: 0.2;
+  transform: rotate(15deg);
+}
+
+@keyframes sparkleMove {
+  from {
+    transform: translate(0, 0);
+  }
+  to {
+    transform: translate(-200px, -200px);
+  }
+}
+
+/* keep login above sparkles */
+.login-card {
+  position: relative;
+  z-index: 2;
+}
+
+/* =========================
+   FLOATING PETALS BACKGROUND
+========================= */
+
+.petals {
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  overflow: hidden;
+  z-index: 0;
+}
+
+.petals::before {
+  content: '🌸 🌸 🌸 🌸 🌸 🌸 🌸 🌸';
+  position: absolute;
+  width: 100%;
+  height: 200%;
+
+  font-size: 24px;
+  opacity: 0.25;
+
+  animation: floatPetals 18s linear infinite;
+}
+
+.petals::after {
+  content: '🌸 🌸 🌸 🌸 🌸 🌸';
+  position: absolute;
+  width: 100%;
+  height: 200%;
+
+  font-size: 18px;
+  opacity: 0.15;
+
+  animation: floatPetals 28s linear infinite reverse;
+}
+
+@keyframes floatPetals {
+  from {
+    transform: translateY(0);
+  }
+  to {
+    transform: translateY(-100%);
+  }
+}
+
+/* =========================
+   CLICK SPARKLES
+========================= */
+
+.click-sparkle {
+  position: fixed;
+  width: 10px;
+  height: 10px;
+
+  background: radial-gradient(circle, #ffffff, #a77bb7);
+  border-radius: 50%;
+
+  pointer-events: none;
+
+  animation: sparkleBurst 1.2s ease-out forwards;
+
+  z-index: 9999;
+}
+
+@keyframes sparkleBurst {
+  0% {
+    transform: scale(1);
+    opacity: 1;
+  }
+  100% {
+    transform: scale(6);
+    opacity: 0;
+  }
+}
+/* =========================
+   LOGIN WRAPPER (DARK MAGIC LAVENDER SKY)
+========================= */
+
+.login-wrapper {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  position: relative;
+  overflow: hidden;
+
+  background: radial-gradient(circle at top, #1b0b2e, #0b0616, #12081f);
+}
+
+/* animated sparkle field */
+.login-wrapper::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+
+  background-image: radial-gradient(
+      circle,
+      rgba(255, 255, 255, 0.9) 1px,
+      transparent 1.5px
+    ),
+    radial-gradient(circle, rgba(167, 123, 183, 0.6) 1px, transparent 1.5px);
+
+  background-size: 80px 80px, 140px 140px;
+  animation: sparkleDrift 18s linear infinite;
+
+  opacity: 0.35;
+}
+
+/* floating glow mist */
+.login-wrapper::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+
+  background: radial-gradient(
+    circle at 50% 30%,
+    rgba(167, 123, 183, 0.25),
+    transparent 60%
+  );
+  filter: blur(40px);
+
+  animation: glowFloat 8s ease-in-out infinite;
+}
+
+/* =========================
+   GLASS MORPHIC LOGIN CARD + SPARKLE ENERGY
+========================= */
+
+.login-card {
+  width: 390px;
+  padding: 38px;
+  border-radius: 28px;
+
+  position: relative;
+  z-index: 2;
+
+  background: rgba(255, 255, 255, 0.08);
+  backdrop-filter: blur(25px);
+  -webkit-backdrop-filter: blur(25px);
+
+  border: 1px solid rgba(167, 123, 183, 0.25);
+
+  box-shadow: 0 0 30px rgba(167, 123, 183, 0.25),
+    inset 0 0 20px rgba(255, 255, 255, 0.05);
+
+  text-align: center;
+
+  animation: cardFloat 6s ease-in-out infinite;
+  overflow: hidden;
+}
+
+/* floating motion */
+@keyframes cardFloat {
+  0% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-14px);
+  }
+  100% {
+    transform: translateY(0);
+  }
+}
+
+/* rotating glow ring */
+.login-card::before {
+  content: '';
+  position: absolute;
+  inset: -3px;
+  border-radius: 30px;
+
+  background: conic-gradient(
+    from 0deg,
+    rgba(167, 123, 183, 0.6),
+    rgba(255, 255, 255, 0.2),
+    rgba(167, 123, 183, 0.4),
+    rgba(255, 255, 255, 0.1)
+  );
+
+  filter: blur(20px);
+  opacity: 0.7;
+
+  animation: rotateGlow 5s linear infinite;
+
+  z-index: -1;
+}
+
+/* floating sparkles INSIDE card */
+.login-card::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+
+  background-image: radial-gradient(
+      circle,
+      rgba(255, 255, 255, 0.9) 1px,
+      transparent 2px
+    ),
+    radial-gradient(circle, rgba(167, 123, 183, 0.6) 1px, transparent 2px);
+
+  background-size: 60px 60px, 100px 100px;
+
+  animation: sparkleMove 12s linear infinite;
+
+  opacity: 0.25;
+  pointer-events: none;
+}
+
+/* =========================
+   INPUTS (GLASS + GLOW)
+========================= */
+
+.login-card input {
+  width: 100%;
+  padding: 13px;
+  margin: 10px 0;
+
+  border-radius: 14px;
+
+  background: rgba(255, 255, 255, 0.06);
+  border: 1px solid rgba(255, 255, 255, 0.15);
+
+  color: #fff;
+  outline: none;
+
+  backdrop-filter: blur(12px);
+
+  transition: 0.3s ease;
+}
+
+.login-card input:focus {
+  transform: scale(1.03);
+
+  border-color: rgba(167, 123, 183, 0.8);
+
+  box-shadow: 0 0 18px rgba(167, 123, 183, 0.6),
+    0 0 40px rgba(167, 123, 183, 0.2);
+}
+
+/* =========================
+   BUTTON (LUXURY GLOW)
+========================= */
+
+.login-card button {
+  width: 100%;
+  padding: 12px;
+  margin-top: 14px;
+
+  border: none;
+  border-radius: 14px;
+
+  background: linear-gradient(135deg, #a77bb7, #6f547d);
+  color: white;
+
+  cursor: pointer;
+
+  box-shadow: 0 0 18px rgba(167, 123, 183, 0.35);
+
+  transition: 0.3s ease;
+}
+
+.login-card button:hover {
+  transform: translateY(-3px) scale(1.02);
+
+  box-shadow: 0 0 25px rgba(167, 123, 183, 0.6),
+    0 0 60px rgba(167, 123, 183, 0.25);
+}
+
+/* =========================
+   TEXT
+========================= */
+
+.login-card h1 {
+  font-family: 'Cormorant Garamond', serif;
+  color: #f3e9fb;
+  font-size: 36px;
+}
+
+.login-card p {
+  color: rgba(255, 255, 255, 0.7);
+}
+
+.hint {
+  color: rgba(255, 255, 255, 0.5);
+  font-size: 13px;
+  margin-top: 12px;
+}
+
+/* =========================
+   ANIMATIONS
+========================= */
+
+@keyframes rotateGlow {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@keyframes sparkleMove {
+  from {
+    transform: translateY(0);
+  }
+  to {
+    transform: translateY(-120px);
+  }
+}
+
+@keyframes sparkleDrift {
+  from {
+    transform: translate(0, 0);
+  }
+  to {
+    transform: translate(-200px, -200px);
+  }
+}
+
+@keyframes glowFloat {
+  0%,
+  100% {
+    opacity: 0.4;
+  }
+  50% {
+    opacity: 0.7;
+  }
+}
+/* =========================
+   FALLING SPARKLES ONLY (LOGIN BACKGROUND)
+========================= */
+
+.login-wrapper {
+  position: relative;
+  overflow: hidden;
+}
+
+/* sparkle layer */
+.login-wrapper::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  z-index: 0;
+
+  /* multiple sparkle dots */
+  background-image: radial-gradient(
+      circle,
+      rgba(255, 255, 255, 0.9) 1px,
+      transparent 2px
+    ),
+    radial-gradient(circle, rgba(167, 123, 183, 0.7) 1px, transparent 2px),
+    radial-gradient(circle, rgba(255, 255, 255, 0.5) 1px, transparent 2px);
+
+  background-size: 60px 60px, 90px 90px, 120px 120px;
+
+  animation: fallingSparkles 12s linear infinite;
+  opacity: 0.35;
+}
+
+/* slow drift downward */
+@keyframes fallingSparkles {
+  0% {
+    transform: translateY(-100px);
+  }
+
+  100% {
+    transform: translateY(100vh);
+  }
+}
+
+/* ensure login card stays above sparkles */
+.login-card {
+  position: relative;
+  z-index: 2;
+}
